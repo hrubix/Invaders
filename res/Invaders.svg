@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="30.48mm" height="128.5mm" viewBox="0 0 30.48 128.5">
+  
+  <rect width="30.48" height="128.5" fill="#1a1a1a"/>
+
+  <g stroke="#dddddd" stroke-width="0.4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="7.2,91 7.62,90 7.62,92"/> 
+    <polyline points="22.11,90 23.61,90 23.61,91 22.11,92 23.61,92"/> 
+    <polyline points="6.87,105.26 8.37,105.26 8.37,106.26 7.37,106.26"/>
+    <polyline points="8.37,106.26 8.37,107.26 6.87,107.26"/> 
+    <polyline points="22.11,105.26 22.11,106.5 23.61,106.5"/> 
+    <polyline points="23.3,105.26 23.3,107.26"/> 
+  </g>
+
+  <g stroke="#dddddd" stroke-width="0.4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    
+    <circle cx="7.62" cy="11" r="1.2" />
+    <line x1="7.62" y1="8.6" x2="7.62" y2="9.3" />
+    <line x1="7.62" y1="13.4" x2="7.62" y2="12.7" />
+    <line x1="5.22" y1="11" x2="5.92" y2="11" />
+    <line x1="10.02" y1="11" x2="9.32" y2="11" />
+    <line x1="5.92" y1="9.3" x2="6.42" y2="9.8" />
+    <line x1="9.32" y1="12.7" x2="8.82" y2="12.2" />
+    <line x1="9.32" y1="9.3" x2="8.82" y2="9.8" />
+    <line x1="5.92" y1="12.7" x2="6.42" y2="12.2" />
+
+    <polyline points="21,10 20,10 20,12 21,12"/> 
+    <polyline points="22.5,10 21.5,10 21.5,12 22.5,12 22.5,10"/> 
+    <polyline points="23,10 23,12 24,12"/> 
+    <polyline points="25.5,10 24.5,10 24.5,12 25.5,12 25.5,10"/> 
+    <polyline points="26,10 26,12"/> 
+    <polyline points="26,10 27,10 27,11 26,11 27,12"/> 
+  </g>
+
+  <g id="components"></g>
+</svg>
